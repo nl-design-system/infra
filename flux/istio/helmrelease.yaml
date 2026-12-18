@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: base
-      version: 1.27.1
+      version: 1.31.5
       sourceRef:
         kind: HelmRepository
         name: istio
@@ -24,7 +24,7 @@ spec:
   chart:
     spec:
       chart: istiod
-      version: 1.27.1
+      version: 1.31.5
       sourceRef:
         kind: HelmRepository
         name: istio
@@ -33,3 +33,8 @@ spec:
     pilot:
       autoscaleMin: 2
       replicaCount: 2
+
+    resources:
+      requests:
+        cpu: 50m
+        memory: 128Mi
